@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Chat</title>
+    <link rel="stylesheet" href="chat.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <!-- SOL PANEL - KULLANICI LİSTESİ -->
+        <div class="sidebar">
+            <h3>Mesajlar</h3>
+            <div id="userList">
+                <!-- Kullanıcılar buraya gelecek -->
+                <div class="info">Henüz mesajlaşacak kimse yok</div>
+            </div>
+            <div style="margin-top: 20px; padding: 10px; background: #f0f0f0;">
+                Hoşgeldin: <span id="myUsername"></span>
+            </div>
+        </div>
+
+        <!-- SAĞ PANEL -->
+        <div class="chat-area">
+
+            <!-- KİMİNLE KONUŞTUĞUNU GÖSTER + MANUEL GİRİŞ -->
+            <div class="top-bar">
+                <input type="text" id="receiverUsername" placeholder="Kullanıcı adı gir veya listeden seç...">
+                <button onclick="selectManualUser()">Sohbet Başlat</button>
+                <h3 id="chatWithUser" style="margin-top: 10px;"></h3>
+            </div>
+
+            <!-- MESAJLAR -->
+            <div id="messages" class="messages"></div>
+
+            <!-- MESAJ GÖNDER -->
+            <div class="input-area">
+                <input type="text" id="messageInput" placeholder="Mesaj yaz...">
+                <button onclick="sendMessage()">Gönder</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="chat.js"></script>
+</body>
+
+</html>
